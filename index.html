@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imoral Comics Official Site</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #a6a8ab;
+      color: #181a1f;
+    }
+
+    /* Barra superior cinza escuro */
+    header {
+      background-color: #22272e;
+      padding: 15px 40px;
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid #16191e;
+    }
+
+    /* Espaço da logo */
+    .logo-box {
+      width: 150px;
+      height: 50px;
+      background-color: #2d333b;
+      border: 2px dashed #6e7681;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: #cdd9e5;
+      border-radius: 6px;
+    }
+
+    /* Área principal */
+    main {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    /* Container horizontal dos 2 livros */
+    .livros-container {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    /* Card de cada e-book */
+    .livro-card {
+      width: 260px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    /* Espaço para a capa do livro */
+    .capa-placeholder {
+      width: 220px;
+      height: 310px;
+      background-color: #d0d2d4;
+      border: 2px dashed #555555;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #333333;
+      font-size: 14px;
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+
+    /* Caso você coloque uma tag <img> dentro da capa */
+    .capa-placeholder img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Nome do livro */
+    .livro-titulo {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: #111111;
+    }
+
+    /* Botão COMPRAR */
+    .btn-comprar {
+      background-color: #912420;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+      padding: 12px 32px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.2s;
+      width: 100%;
+      max-width: 220px;
+    }
+
+    .btn-comprar:hover {
+      background-color: #701a17;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra superior cinza escuro -->
+  <header>
+    <div class="logo-box">
+      SUA LOGO AQUI
+      <!-- Para usar imagem, apague o texto acima e descomente a linha abaixo: -->
+      <!-- <img src="sua-logo.png" alt="Logo" style="max-height: 45px;"> -->
+    </div>
+  </header>
+
+  <!-- Conteúdo principal com os 2 livros lado a lado -->
+  <main>
+    <div class="livros-container">
+
+      <!-- E-book 1 -->
+      <div class="livro-card">
+        <div class="capa-placeholder">
+          Capa do E-book 1
+          <!-- Para colocar imagem: <img src="capa1.jpg" alt="Capa E-book 1"> -->
+        </div>
+        <h2 class="livro-titulo">Diário do Dan: Assalto Abrasivo</h2>
+        <a href="#" class="btn-comprar">COMPRAR</a>
+      </div>
+
+      <!-- E-book 2 -->
+      <div class="livro-card">
+        <div class="capa-placeholder">
+          Capa do E-book 2
+          <!-- Para colocar imagem: <img src="capa2.jpg" alt="Capa E-book 2"> -->
+        </div>
+        <h2 class="livro-titulo">Nome do E-book 2</h2>
+        <a href="#" class="btn-comprar">COMPRAR</a>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>
+
